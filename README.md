@@ -6,6 +6,8 @@
 
 把大模型的「概率性输出」，用校验规则、人工闸门与确定性执行，约束成可交付的业务流程。
 
+> 目前在找 **AI Agent / 大模型应用开发** 方向的岗位，欢迎通过 GitHub 或简历联系。
+
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Coze](https://img.shields.io/badge/Coze-4B53F2?style=flat-square)](https://www.coze.cn/)
 [![RAG](https://img.shields.io/badge/RAG-0EA5E9?style=flat-square)](#)
