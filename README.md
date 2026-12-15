@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Chu 👋
+# Hi, I'm Chu Xiangzhe 👋
 
 **AI Agent / LLM 应用开发 · RPA 自动化**
 
