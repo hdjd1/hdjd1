@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm 楚湘喆 👋
+# Hi, I'm 楚 👋
 
 **AI Agent / LLM 应用开发 · RPA 自动化**
 
